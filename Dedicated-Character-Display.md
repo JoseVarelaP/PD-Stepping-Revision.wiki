@@ -1,5 +1,7 @@
 The Dedicated Character Display is a replacement of the regular character display that is shown on Gameplay.
 
+![Example of Dedicated Character Display](Dedicated-Character-example.png)
+
 It allows for the characters selected by the player to be placed inside a stage, that is set by the current [Location.](https://github.com/JoseVarelaP/PD-Stepping-Revision/wiki/Locations)
 
 ## Options included with Dedicated Character Display
