@@ -4,14 +4,14 @@ It allows for the characters selected by the player to be placed inside a stage,
 
 ## Options included with Dedicated Character Display
 
-### Allow Stops
+#### Allow Stops
 This will allow the model to attempt to stop its animation any time there's a stop going on in the stepfile. Effects on this option will depend on your system's perfomance.
 
-### Show Song Data
+#### Show Song Data
 Shows a small summary of the current song before the first note begins.
 It only shows up if there's enough time. Fade out is 4 beats before the first note.
 
 ![Example of the Song Data Preview](DediSongData.png)
 
-### Measures until next camera
+#### Measures until next camera
 This can change the ammount of measures the camera will wait until the next camera preset is loaded. It has a range of 1 to 4 measures; default being 2, as StepMania's in-engine character camera changes every 4 beats (2 measures).
