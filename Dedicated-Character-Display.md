@@ -17,4 +17,4 @@ It only shows up if there's enough time. Fade out is 4 beats before the first no
 
 <h4>Measures until next camera</h4>
 
-This can change the ammount of measures the camera will wait until the next camera preset is loaded. It has a range of 1 to 4 measures; default being 2, as StepMania's in-engine character camera changes every 4 beats (2 measures).
+This can change the ammount of measures the camera will wait until the next camera preset is loaded. It has a range of 1 to 4 measures; default being 2, as StepMania's in-engine character camera changes every 8 beats (2 measures).
