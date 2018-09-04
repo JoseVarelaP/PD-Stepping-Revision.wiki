@@ -21,7 +21,7 @@ To ensure the game knows when to load these materials, you should create a file 
 AbleToChangeLight=false
 ```
 
-And as a last step, create another file called `LocationName.nam` and type the name of the stage.
+And as a last step, create another file called `LocationName.cfg` and type the name of the stage.
 
 And with that, you're able to play the stage on Stepping Revision, you just need to select it from the Theme options.
 
