@@ -1,6 +1,6 @@
 Locations in Stepping Revision since Sep. 3, 2018 are now automated, allowing for anyone to put their stages and instantly play them.
 
-To add one, simply create a stage, or convert one into a MilkShape 3D ASCII format. After that's done, you need to separate the material. Doing this is simple, simply copy all the contents of the "Materials" section and put them in a new file.
+To add one, simply create a stage, or convert one into a MilkShape 3D ASCII format. After that's done, you need to separate the material. Doing this is simple, simply move all the contents of the "Materials" section and put them in a new file.
 
 ![Copying the Materials section to another file](copyingmat.png)
 
