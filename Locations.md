@@ -52,13 +52,6 @@ This is essencially a blank ActorFrame. It is always expecting a table. Now, thi
 ```lua
 local t = Def.ActorFrame{}
 
--- This is a useful function to Reset the camera.
-local function ResetCamera(self)
-	Camera:rotationy(180):rotationx(0):rotationz(0)
-	:z(WideScale(300,400))
-	:stopeffect()
-end
-
 -- Initial Tween will be the VERY FIRST camera tween
 -- that begins before the song starts.
 t.InitialTweenMessageCommand=function(self)
@@ -68,8 +61,8 @@ end
 -- Here we add a camera tween, it will spin the camera by 10 on the Y axis
 -- and also apply a rotation of 10 on the X axis.
 t.Camera1MessageCommand=function(self)
-    -- Here, we're using that function we created at the beginning, to reset the camera back to normal.
-	ResetCamera(self)
+    -- Here, we're using a function that resets the camera. IT resets the position, rotation and effect currently in place.
+	CAMERA:ResetCamera(self)
 	Camera:rotationx(30):spin()
 	:effectmagnitude(0,10,0)
 end
