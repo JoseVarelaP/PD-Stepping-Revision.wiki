@@ -39,7 +39,7 @@ And with that, you're able to play the stage on Stepping Revision, you just need
 
 Every Location can have it's own unique set of cameras, to make it more dynamic and it already is.
 
-To add one, simply create a new file called `Cameras.lua` and start by adding the following:
+To add one, simply create a new file called `Cameras.lua` inside the same folder you created the stage, and start by adding the following:
 
 ```lua
 local t = Def.ActorFrame{}
@@ -47,7 +47,7 @@ local t = Def.ActorFrame{}
 return t;
 ```
 
-This is essencially a blank ActorFrame. It is always expecting a table. Now, this is actually connected to the Dedicated Character Display, so now, the only thing you need to do is add a camera, according to the number it will represent.
+This is essencially a blank ActorFrame. It is always expecting a table, so we return it by `return t;`, **t** being the table in question. Now, this is actually connected to the Dedicated Character Display, so now, the only thing you need to do is add a camera, according to the number it will represent.
 
 ```lua
 local t = Def.ActorFrame{}
@@ -80,6 +80,8 @@ NumCameras=5
 
 As you might have guessed, even 1 camera is accepted, in case you don't want to make more cameras, and just want a static one. The limit for cameras is unset, so you can make as many as you want.
 
+Camera loading right now is on a random value of chance. There's also the option to make it sequential by going to the options menu or assigning it to the ModelConfig file.
+
 ### Complete list of commands for ModelConfig
 
 ```python
@@ -103,5 +105,8 @@ StageZoom=1
 # Sets the ammount of cameras available for the stage. Default is 5.
 # Instances where only 1 camera is needed are also acceptable.
 NumCameras=5
+
+# Set if the DCD will cycle the camera tweens randomly or sequentially.
+IsCameraTweenSequential=false
 ```
 
