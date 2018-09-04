@@ -62,7 +62,7 @@ end
 -- and also apply a rotation of 10 on the X axis.
 t.Camera1MessageCommand=function(self)
     -- Here, we're using a function that resets the camera. IT resets the position, rotation and effect currently in place.
-	CAMERA:ResetCamera(self)
+	CAMERA:ResetCamera()
 	Camera:rotationx(30):spin()
 	:effectmagnitude(0,10,0)
 end
