@@ -1,6 +1,10 @@
 Locations in Stepping Revision since Sep. 3, 2018 are now automated, allowing for anyone to put their stages and instantly play them.
 
-To add one, simply create a stage, or convert one into a MilkShape 3D ASCII format. After that's done, you need to separate the material. Doing this is simple, simply move all the contents of the "Materials" section and put them in a new file.
+To add one, simply create a stage, or convert one into a MilkShape 3D ASCII format. After that's done, copy the contents of the stage into a new folder on `ThemeFolder/Locations/`. And also ensure to change the name of the .txt file it outputed to `model.txt`. It should look something like this:
+
+![Creating a new location](NewLocation.png)
+
+After that, you need to separate the material. Doing this is simple, open the model.txt file and simply move all the contents of the "Materials" section and put them in a new file.
 
 ![Copying the Materials section to another file](copyingmat.png)
 
@@ -10,7 +14,9 @@ When saving, you need to keep in mind the following question: Does the model sup
 
 If not, then you must name the material name `main_material.txt`.
 
-But if it's true, then name the day and night materials accordingly to `day_material.txt` and `night_material.txt`.
+But if it's true, then name the day and night materials accordingly to `day_material.txt` and `night_material.txt`. When that's done it should look something like this:
+
+![Materials Example](Materials_Example.png)
 
 To ensure the game knows when to load these materials, you should create a file called `ModelConfig.cfg` and create the following line:
 
@@ -23,7 +29,65 @@ AbleToChangeLight=false
 
 And as a last step, create another file called `LocationName.cfg` and type the name of the stage.
 
+![Showing how to type the name of the stage in LocationName.cfg](AddingLocationName.png)
+
 And with that, you're able to play the stage on Stepping Revision, you just need to select it from the Theme options.
+
+![Choosing the new location that has been created.](ChoosingNewLocation.png)
+
+
+
+### Cameras
+
+Every Location can have it's own unique set of cameras, to make it more dynamic and it already is.
+
+To add one, simply create a new file called `Cameras.lua` and start by adding the following:
+
+```lua
+local t = Def.ActorFrame{}
+
+return t;
+```
+
+This is essencially a blank ActorFrame. It is always expecting a table. Now, this is actually connected to the Dedicated Character Display, so now, the only thing you need to do is add a camera, according to the number it will represent.
+
+```lua
+local t = Def.ActorFrame{}
+
+-- This is a useful function to Reset the camera.
+local function ResetCamera(self)
+	Camera:rotationy(180):rotationx(0):rotationz(0)
+	:z(WideScale(300,400))
+	:stopeffect()
+end
+
+-- Initial Tween will be the VERY FIRST camera tween
+-- that begins before the song starts.
+t.InitialTweenMessageCommand=function(self)
+	Camera:addz(-40):decelerate(3):addz(40)
+end
+
+-- Here we add a camera tween, it will spin the camera by 10 on the Y axis
+-- and also apply a rotation of 10 on the X axis.
+t.Camera1MessageCommand=function(self)
+    -- Here, we're using that function we created at the beginning, to reset the camera back to normal.
+	ResetCamera(self)
+	Camera:rotationx(30):spin()
+	:effectmagnitude(0,10,0)
+end
+
+return t;
+```
+
+Usual formula is `Camera[n]MessageCommand`. You can give the ammount of cameras that will be loaded, by adding this to ModelConfig.cfg on your Location's folder:
+
+```python
+# Sets the ammount of cameras available for the stage. Default is 5.
+# Instances where only 1 camera is needed are also acceptable.
+NumCameras=5
+```
+
+As you might have guessed, even 1 camera is accepted, in case you don't want to make more cameras, and just want a static one. The limit for cameras is unset, so you can make as many as you want.
 
 ### Complete list of commands for ModelConfig
 
