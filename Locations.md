@@ -8,8 +8,6 @@ After that, you need to separate the material. Doing this is simple, open the mo
 
 ![Copying the Materials section to another file](copyingmat.png)
 
-
-
 When saving, you need to keep in mind the following question: Does the model support lighting for a day/night cycle?
 
 If not, then you must name the material name `main_material.txt`.
@@ -35,7 +33,7 @@ And with that, you're able to play the stage on Stepping Revision, you just need
 
 ![Choosing the new location that has been created.](ChoosingNewLocation.png)
 
-
+*(Additional Note: Locations can have bones to animate stuff inside them.)*
 
 ### Cameras
 
