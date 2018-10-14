@@ -4,6 +4,8 @@ To add one, simply create a stage, or convert one into a MilkShape 3D ASCII form
 
 ![Creating a new location](NewLocation.png)
 
+(Location of textures depends entirely on how the model works with them. They can be placed on the root or inside a folder of the location.)
+
 After that, you need to separate the material. Doing this is simple, open the model.txt file and simply move all the contents of the "Materials" section and put them in a new file.
 
 ![Copying the Materials section to another file](copyingmat.png)
