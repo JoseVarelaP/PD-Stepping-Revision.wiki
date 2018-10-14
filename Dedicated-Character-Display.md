@@ -6,9 +6,6 @@ It allows for the characters selected by the player to be placed inside a stage,
 
 ## Options included with Dedicated Character Display
 
-#### Allow Stops
-This will allow the model to attempt to stop its animation any time there's a stop going on in the stepfile. Effects on this option will depend on your system's perfomance.
-
 #### Show Song Data
 Shows a small summary of the current song before the first note begins.
 It only shows up if there's enough time. Fade out is 4 beats before the first note.
