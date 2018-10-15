@@ -15,3 +15,19 @@ It only shows up if there's enough time. Fade out is 4 beats before the first no
 <h4>Measures until next camera</h4>
 
 This can change the ammount of measures the camera will wait until the next camera preset is loaded. It has a range of 1 to 4 measures; default being 2, as StepMania's in-engine character camera changes every 8 beats (2 measures).
+
+<h4>Low BPM Range</h4>
+
+Set the low BPM neccesary for the Range to hit its lowest. (Default is 60)
+
+<h4>Max BPM Range</h4>
+
+Set the max BPM neccesary for the Range to hit its highest. (Default is 300)
+
+<h4>Low Range Multiplier</h4>
+
+Set the range in which the Model Updater will multiply at in its lowest. (Default is 0.75)
+
+<h4>Max Range Multiplier</h4>
+
+Set the range in which the Model Updater will multiply at in its maximum. (Default is 1.5)
