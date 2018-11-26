@@ -1,4 +1,3 @@
-# Diva Room
 The Diva Room, in the Project Diva games, is a place where you can interact with the characters and do activies with them,
 and even decorate their place with furniture and other items.
 
